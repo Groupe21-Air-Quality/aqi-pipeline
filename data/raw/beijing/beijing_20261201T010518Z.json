@@ -1,0 +1,32 @@
+{
+  "city": "Beijing",
+  "country": "China",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "collected_at_utc": "20261201T010518Z",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 116.4075,
+      "lat": 39.904
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 5
+        },
+        "components": {
+          "co": 1150.58,
+          "no": 9.3,
+          "no2": 71.06,
+          "o3": 19.77,
+          "so2": 42.01,
+          "pm2_5": 91.1,
+          "pm10": 143.39,
+          "nh3": 13.41
+        },
+        "dt": 1796086698
+      }
+    ]
+  }
+}
