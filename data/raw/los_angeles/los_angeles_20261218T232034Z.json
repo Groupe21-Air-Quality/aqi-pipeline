@@ -1,0 +1,32 @@
+{
+  "city": "Los Angeles",
+  "country": "USA",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "collected_at_utc": "20261218T232034Z",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": -118.2428,
+      "lat": 34.0537
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 3
+        },
+        "components": {
+          "co": 388.43,
+          "no": 1.75,
+          "no2": 18.67,
+          "o3": 122.44,
+          "so2": 5.7,
+          "pm2_5": 40.27,
+          "pm10": 56.06,
+          "nh3": 0.66
+        },
+        "dt": 1797635820
+      }
+    ]
+  }
+}
