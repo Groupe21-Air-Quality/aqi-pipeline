@@ -1,0 +1,32 @@
+{
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "collected_at_utc": "20261229T102618Z",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 2.3522,
+      "lat": 48.8566
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 2
+        },
+        "components": {
+          "co": 165.72,
+          "no": 0.11,
+          "no2": 5.47,
+          "o3": 61.51,
+          "so2": 0.47,
+          "pm2_5": 3.7,
+          "pm10": 8,
+          "nh3": 0.36
+        },
+        "dt": 1798539979
+      }
+    ]
+  }
+}
